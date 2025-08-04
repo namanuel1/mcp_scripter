@@ -1,0 +1,17 @@
+{
+  "session_id": "session_20250803_182657_d5272433",
+  "start_time": "2025-08-03T18:26:57.044821",
+  "end_time": "2025-08-03T18:27:15.032495",
+  "interactions": [
+    {
+      "prompt": "",
+      "response": "I'll help you with coding tasks. What would you like me to work on?\n> hello\nSelected 1 lines from src/recording/tmux_wrapper.py in Visual\nStudio Code\nHello! I see you have a file open at\n/Users/namanuel11/Desktop/mcp_scripter/src/recording/tmux_wrapper.py\nwith line 167 selected. How can I help you with your code today?\nTotal cost:            $0.2385\nTotal duration (API):  7.8s\nTotal duration (wall): 11.2s\nTotal code changes:    0 lines added, 0 lines removed\nUsage by model:\nclaude-3-5-haiku:  242 input, 44 output, 0 cache read, 0 cache write\nclaude-sonnet:  6 input, 83 output, 0 cache read, 63.2k cache write\nCapturing terminal display...\n# Session ended: Sun Aug  3 18:27:15 PDT 2025",
+      "mcp_tools_used": [],
+      "timestamp": "2025-08-03T18:27:15.033829",
+      "interaction_id": "cb7ef4f4"
+    }
+  ],
+  "shell_commands": [],
+  "mcp_config_path": null,
+  "session_goal": "Test final visual capture fix"
+}

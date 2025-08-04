@@ -1,0 +1,15 @@
+# MCP Scripter Clean Session Log
+# Session: session_20250803_174539_19c209f6
+# Goal: Test interactive application output capture
+# Started: Sun Aug  3 17:45:39 PDT 2025
+
+$ claude code
+# Starting interactive command: claude code
+# Interactive session output:
+Command: claude code
+script: claude code: No such file or directory
+
+Command exit status: 1
+
+
+# Session ended: Sun Aug  3 17:46:05 PDT 2025

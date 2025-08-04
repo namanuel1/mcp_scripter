@@ -1,0 +1,10 @@
+# MCP Scripter Clean Session Log
+# Session: session_20250803_174358_e8b0e7b8
+# Goal: Test real-time output display and logging
+# Started: Sun Aug  3 17:43:58 PDT 2025
+claude code
+# Interactive command completed
+exot
+/var/folders/4d/25rhljt91277rvm0lxhs5dl40000gn/T/tmpk1y8iutt.sh: line 73: exot: command not found
+# Exit code: 127
+# Session ended: Sun Aug  3 17:44:21 PDT 2025

@@ -1,0 +1,9 @@
+{
+  "session_id": "session_20250803_175455_82c3c7b9",
+  "start_time": "2025-08-03T17:54:55.168232",
+  "end_time": "2025-08-03T17:55:59.932621",
+  "interactions": [],
+  "shell_commands": [],
+  "mcp_config_path": null,
+  "session_goal": "Test fixed tmux-based clean visual capture"
+}

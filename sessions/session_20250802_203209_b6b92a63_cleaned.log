@@ -1,0 +1,15 @@
+# Goal: test Cleaner input
+# Start Time: 2025-08-02T20:32:09.171191
+# End Time: 2025-08-02T20:51:09.417152
+SHELL_CMD: claude code
+OUTPUT: I see you typed "code" - how can I help you with your coding needs? I can assist with:
+- Reading and analyzing code files
+- Making edits and improvements
+- Running tests and builds
+- Debugging issues
+- Implementing new features
+- And more!
+What would you like me to do?
+SHELL_CMD: what are you
+OUTPUT: what: are: No such file or directory
+what: you: No such file or directory

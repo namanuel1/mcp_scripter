@@ -1,0 +1,9 @@
+{
+  "session_id": "session_20250802_205040_63f5dbf0",
+  "start_time": "2025-08-02T20:50:40.511077",
+  "end_time": "2025-08-02T20:50:49.571804",
+  "interactions": [],
+  "shell_commands": [],
+  "mcp_config_path": null,
+  "session_goal": "test complete tmux terminal capture"
+}

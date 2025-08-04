@@ -1,0 +1,16 @@
+# MCP Scripter Clean Session Log
+# Session: session_20250803_180033_1902770e
+# Goal: Test asciinema-based exact visual capture
+# Started: Sun Aug  3 18:00:33 PDT 2025
+claude code
+# Starting interactive command: claude code
+# Using tmux for terminal capture
+# Terminal screen capture:
+claude code
+# Starting interactive command: claude code
+# Using tmux for terminal capture
+# Terminal screen capture:
+exi
+/var/folders/4d/25rhljt91277rvm0lxhs5dl40000gn/T/tmpnomc8f6f.sh: line 169: exi: command not found
+# Exit code: 127
+# Session ended: Sun Aug  3 18:02:39 PDT 2025
